@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+# Your real ad exports stay private
+*-campaigns.csv
+!examples/sample-campaigns.csv

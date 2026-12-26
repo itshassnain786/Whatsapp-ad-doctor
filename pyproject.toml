@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whatsapp-ad-doctor"
+version = "0.1.0"
+description = "Kill / scale / hold decisions for click-to-WhatsApp ads from a CSV export"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+whatsapp-ad-doctor = "whatsapp_ad_doctor.cli:main"
+
+[tool.setuptools]
+packages = ["whatsapp_ad_doctor"]
